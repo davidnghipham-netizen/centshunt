@@ -11,9 +11,9 @@
     "university": "Universita' degli studi di Messina",
     "city": "MESSINA",
     "date": "17/12/2026",
-    "seats": 1,
-    "status": "POSTI DISPONIBILI",
-    "available": true
+    "seats": 0,
+    "status": "POSTI ESAURITI",
+    "available": false
   },
   "CENT@CASA|Sapienza Università di Roma|ROMA|11/12/2026|17/12/2026": {
     "university": "Sapienza Università di Roma",
@@ -62,5 +62,13 @@
     "seats": 0,
     "status": "POSTI ESAURITI",
     "available": false
+  },
+  "CENT@UNI|Politecnico di Torino|TASHKENT|06/01/2027|12/01/2027": {
+    "university": "Politecnico di Torino",
+    "city": "TASHKENT",
+    "date": "12/01/2027",
+    "seats": 50,
+    "status": "POSTI DISPONIBILI",
+    "available": true
   }
 }
