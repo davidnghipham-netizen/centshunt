@@ -67,8 +67,8 @@
     "university": "Politecnico di Torino",
     "city": "TASHKENT",
     "date": "12/01/2027",
-    "seats": 2,
-    "status": "POSTI DISPONIBILI",
-    "available": true
+    "seats": 0,
+    "status": "POSTI ESAURITI",
+    "available": false
   }
 }
