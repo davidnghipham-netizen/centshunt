@@ -35,9 +35,9 @@
     "university": "Università degli studi di Padova",
     "city": "PADOVA",
     "date": "17/12/2026",
-    "seats": 0,
-    "status": "POSTI ESAURITI",
-    "available": false
+    "seats": 50,
+    "status": "POSTI DISPONIBILI",
+    "available": true
   },
   "CENT@CASA|Università Ca' Foscari Venezia|VENEZIA|11/12/2026|17/12/2026": {
     "university": "Università Ca' Foscari Venezia",
