@@ -19,9 +19,9 @@
     "university": "Sapienza Università di Roma",
     "city": "ROMA",
     "date": "17/12/2026",
-    "seats": 0,
-    "status": "POSTI ESAURITI",
-    "available": false
+    "seats": 1,
+    "status": "POSTI DISPONIBILI",
+    "available": true
   },
   "CENT@CASA|Politecnico di Milano|MILANO|11/12/2026|17/12/2026": {
     "university": "Politecnico di Milano",
