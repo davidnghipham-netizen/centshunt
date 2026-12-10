@@ -59,7 +59,7 @@
     "university": "Universita' Degli Studi di Trieste",
     "city": "TRIESTE",
     "date": "12/01/2027",
-    "seats": 30,
+    "seats": 24,
     "status": "POSTI DISPONIBILI",
     "available": true
   },
@@ -75,8 +75,8 @@
     "university": "Politecnico di Torino",
     "city": "TASHKENT",
     "date": "12/01/2027",
-    "seats": 0,
-    "status": "POSTI ESAURITI",
-    "available": false
+    "seats": 1,
+    "status": "POSTI DISPONIBILI",
+    "available": true
   }
 }
