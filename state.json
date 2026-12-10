@@ -55,6 +55,14 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
+  "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|06/01/2027|12/01/2027": {
+    "university": "Universita' Degli Studi di Trieste",
+    "city": "TRIESTE",
+    "date": "12/01/2027",
+    "seats": 34,
+    "status": "POSTI DISPONIBILI",
+    "available": true
+  },
   "CENT@UNI|Politecnico di Torino|TORINO|06/01/2027|12/01/2027": {
     "university": "Politecnico di Torino",
     "city": "TORINO",
