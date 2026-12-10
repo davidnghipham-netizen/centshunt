@@ -27,9 +27,9 @@
     "university": "Politecnico di Milano",
     "city": "MILANO",
     "date": "17/12/2026",
-    "seats": 81,
-    "status": "POSTI DISPONIBILI",
-    "available": true
+    "seats": 0,
+    "status": "POSTI ESAURITI",
+    "available": false
   },
   "CENT@CASA|Università degli studi di Padova|PADOVA|11/12/2026|17/12/2026": {
     "university": "Università degli studi di Padova",
