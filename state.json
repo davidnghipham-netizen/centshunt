@@ -4,7 +4,7 @@
     "city": "ROMA",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@UNI|Universita' degli studi di Messina|MESSINA|11/12/2026|17/12/2026": {
@@ -12,7 +12,7 @@
     "city": "MESSINA",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@CASA|Sapienza Università di Roma|ROMA|11/12/2026|17/12/2026": {
@@ -20,7 +20,7 @@
     "city": "ROMA",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@CASA|Politecnico di Milano|MILANO|11/12/2026|17/12/2026": {
@@ -28,7 +28,7 @@
     "city": "MILANO",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@CASA|Università degli studi di Padova|PADOVA|11/12/2026|17/12/2026": {
@@ -36,7 +36,7 @@
     "city": "PADOVA",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@CASA|Università Ca' Foscari Venezia|VENEZIA|11/12/2026|17/12/2026": {
@@ -44,7 +44,7 @@
     "city": "VENEZIA",
     "date": "17/12/2026",
     "seats": 0,
-    "status": "POSTI ESAURITI",
+    "status": "ISCRIZIONI CONCLUSE",
     "available": false
   },
   "CENT@CASA|Sapienza Università di Roma|ROMA|06/01/2027|12/01/2027": {
