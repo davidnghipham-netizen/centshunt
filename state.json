@@ -19,7 +19,7 @@
     "university": "Sapienza Università di Roma",
     "city": "ROMA",
     "date": "17/12/2026",
-    "seats": 8,
+    "seats": 9,
     "status": "ISCRIZIONI CONCLUSE",
     "available": true
   },
@@ -27,9 +27,9 @@
     "university": "Politecnico di Milano",
     "city": "MILANO",
     "date": "17/12/2026",
-    "seats": 0,
+    "seats": 8,
     "status": "ISCRIZIONI CONCLUSE",
-    "available": false
+    "available": true
   },
   "CENT@CASA|Università degli studi di Padova|PADOVA|11/12/2026|17/12/2026": {
     "university": "Università degli studi di Padova",
