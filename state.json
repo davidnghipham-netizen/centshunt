@@ -15,6 +15,14 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
+  "CENT@CASA|Università degli studi di Brescia|BRESCIA|06/01/2027|12/01/2027": {
+    "university": "Università degli studi di Brescia",
+    "city": "BRESCIA",
+    "date": "12/01/2027",
+    "seats": 30,
+    "status": "POSTI DISPONIBILI",
+    "available": true
+  },
   "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|06/01/2027|12/01/2027": {
     "university": "Universita' Degli Studi di Trieste",
     "city": "TRIESTE",
