@@ -19,9 +19,9 @@
     "university": "Università degli studi di Brescia",
     "city": "BRESCIA",
     "date": "12/01/2027",
-    "seats": 30,
-    "status": "POSTI DISPONIBILI",
-    "available": true
+    "seats": 0,
+    "status": "POSTI ESAURITI",
+    "available": false
   },
   "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|06/01/2027|12/01/2027": {
     "university": "Universita' Degli Studi di Trieste",
