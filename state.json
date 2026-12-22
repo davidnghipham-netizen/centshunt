@@ -15,6 +15,14 @@
     "status": "ISCRIZIONI CHIUSE",
     "available": false
   },
+  "CENT@CASA|Università degli studi di Padova|PADOVA|06/01/2027|12/01/2027": {
+    "university": "Università degli studi di Padova",
+    "city": "PADOVA",
+    "date": "12/01/2027",
+    "seats": 0,
+    "status": "POSTI ESAURITI",
+    "available": false
+  },
   "CENT@CASA|Università degli studi di Brescia|BRESCIA|06/01/2027|12/01/2027": {
     "university": "Università degli studi di Brescia",
     "city": "BRESCIA",
