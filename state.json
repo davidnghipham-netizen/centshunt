@@ -1,4 +1,12 @@
 {
+  "CENT@CASA|Università degli studi della Campania|CASERTA|06/01/2027|12/01/2027": {
+    "university": "Università degli studi della Campania",
+    "city": "CASERTA",
+    "date": "12/01/2027",
+    "seats": 22,
+    "status": "POSTI DISPONIBILI",
+    "available": true
+  },
   "CENT@CASA|Sapienza Università di Roma|ROMA|06/01/2027|12/01/2027": {
     "university": "Sapienza Università di Roma",
     "city": "ROMA",
