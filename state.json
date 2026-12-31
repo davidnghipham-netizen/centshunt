@@ -1,5 +1,5 @@
 {
-  "CENT@CASA|Università degli studi della Campania|CASERTA|06/01/2027|12/01/2027": {
+  "CENT@CASA|Università degli studi della Campania|CASERTA|07/01/2027|12/01/2027": {
     "university": "Università degli studi della Campania",
     "city": "CASERTA",
     "date": "12/01/2027",
@@ -7,7 +7,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@CASA|Sapienza Università di Roma|ROMA|06/01/2027|12/01/2027": {
+  "CENT@CASA|Sapienza Università di Roma|ROMA|07/01/2027|12/01/2027": {
     "university": "Sapienza Università di Roma",
     "city": "ROMA",
     "date": "12/01/2027",
@@ -15,7 +15,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@CASA|Politecnico di Milano|MILANO|06/01/2027|12/01/2027": {
+  "CENT@CASA|Politecnico di Milano|MILANO|07/01/2027|12/01/2027": {
     "university": "Politecnico di Milano",
     "city": "MILANO",
     "date": "12/01/2027",
@@ -23,7 +23,7 @@
     "status": "ISCRIZIONI CHIUSE",
     "available": false
   },
-  "CENT@CASA|Università degli studi di Padova|PADOVA|06/01/2027|12/01/2027": {
+  "CENT@CASA|Università degli studi di Padova|PADOVA|07/01/2027|12/01/2027": {
     "university": "Università degli studi di Padova",
     "city": "PADOVA",
     "date": "12/01/2027",
@@ -31,7 +31,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@CASA|Università degli studi di Brescia|BRESCIA|06/01/2027|12/01/2027": {
+  "CENT@CASA|Università degli studi di Brescia|BRESCIA|07/01/2027|12/01/2027": {
     "university": "Università degli studi di Brescia",
     "city": "BRESCIA",
     "date": "12/01/2027",
@@ -39,7 +39,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@CASA|Università Ca' Foscari Venezia|VENEZIA|06/01/2027|12/01/2027": {
+  "CENT@CASA|Università Ca' Foscari Venezia|VENEZIA|07/01/2027|12/01/2027": {
     "university": "Università Ca' Foscari Venezia",
     "city": "VENEZIA",
     "date": "12/01/2027",
@@ -47,7 +47,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@UNI|Università Degli Studi Di Napoli Federico II|NAPOLI|06/01/2027|12/01/2027": {
+  "CENT@UNI|Università Degli Studi Di Napoli Federico II|NAPOLI|07/01/2027|12/01/2027": {
     "university": "Università Degli Studi Di Napoli Federico II",
     "city": "NAPOLI",
     "date": "12/01/2027",
@@ -55,7 +55,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|06/01/2027|12/01/2027": {
+  "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|07/01/2027|12/01/2027": {
     "university": "Universita' Degli Studi di Trieste",
     "city": "TRIESTE",
     "date": "12/01/2027",
@@ -63,7 +63,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@UNI|Politecnico di Torino|TORINO|06/01/2027|12/01/2027": {
+  "CENT@UNI|Politecnico di Torino|TORINO|07/01/2027|12/01/2027": {
     "university": "Politecnico di Torino",
     "city": "TORINO",
     "date": "12/01/2027",
@@ -71,7 +71,7 @@
     "status": "POSTI ESAURITI",
     "available": false
   },
-  "CENT@UNI|Politecnico di Torino|TASHKENT|06/01/2027|12/01/2027": {
+  "CENT@UNI|Politecnico di Torino|TASHKENT|07/01/2027|12/01/2027": {
     "university": "Politecnico di Torino",
     "city": "TASHKENT",
     "date": "12/01/2027",
